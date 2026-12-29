@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Streamlit-app-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Groq-LLM-F55036?style=flat-square" alt="Groq" />
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License" />
-  <img src="https://img.shields.io/github/actions/workflow/status/CodeCraftsmanSandeep/Matrix-AI-Demo/ci.yml?style=flat-square&label=CI" alt="CI status" />
+  <img src="https://img.shields.io/github/actions/workflow/status/CodeCraftsmanSandeep/Matrix-AI/ci.yml?style=flat-square&label=CI" alt="CI status" />
 </p>
 
 <p align="center">
@@ -82,8 +82,8 @@ More detail: [`docs/architecture.md`](docs/architecture.md)
 ## Quick start
 
 ```bash
-git clone https://github.com/CodeCraftsmanSandeep/Matrix-AI-Demo.git
-cd Matrix-AI-Demo
+git clone https://github.com/CodeCraftsmanSandeep/Matrix-AI.git
+cd Matrix-AI
 make setup
 source .venv/bin/activate
 cp .env.example .env
@@ -119,7 +119,7 @@ matrix-ai "Which company looks most cash efficient?" \
 ## Repository layout
 
 ```text
-Matrix-AI-Demo/
+Matrix-AI/
 ├── app.py                  Streamlit app
 ├── src/matrix_ai/          Package: documents, prompts, LLM, parser, CLI
 ├── tests/                  Parser, prompt, document, and CLI tests
